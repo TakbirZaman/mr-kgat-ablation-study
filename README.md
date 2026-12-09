@@ -1,5 +1,7 @@
 # MR-KGAT Ablation Study
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25021331.svg)](https://doi.org/10.5281/zenodo.25021331)
+
 Supplementary code for the journal manuscript. This repository contains the eight
 Jupyter notebooks used for the ablation study of the proposed **MR-KGAT** model
 (Variant E) for drug side-effect prediction on a knowledge graph.
@@ -62,4 +64,5 @@ No model, training, or evaluation code was changed during renaming.
 
 The code in this repository is released under the MIT Licence (see
 `LICENSE`). The dataset is released under CC0 1.0 (see the Dataset section
-above). If you use this code, please cite it using `CITATION.cff`.
+above). If you use this code, please cite it using `CITATION.cff`
+(DOI: [10.5281/zenodo.25021331](https://doi.org/10.5281/zenodo.25021331), concept DOI covering all versions).
