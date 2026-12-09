@@ -40,6 +40,16 @@ the *Dataset Loading* section, and writes checkpoints and the metrics summary
 `N_FOLDS`-fold cross-validation with the seed and hyperparameters defined in
 each notebook.
 
+## Dataset
+
+Public dataset (CC0 1.0):
+<https://www.kaggle.com/datasets/takbirzamannahin/stitch-sider-dataset>
+
+It contains `sider.tsv` (SIDER drug side-effect associations),
+`stitch_chch.tsv` (STITCH chemical–chemical channel), and
+`stitch_chg.tsv` (STITCH chemical–gene channel), which the notebooks attach
+from `/kaggle/input/`.
+
 ## Renaming note
 
 The notebooks were renamed from their original working titles
