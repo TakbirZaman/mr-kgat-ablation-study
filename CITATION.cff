@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "MR-KGAT Ablation Study"
+abstract: "Supplementary code for the MR-KGAT journal manuscript: ablation study of K-Bins degree-based stratification, a 3-channel multi-relation graph, and relation-aware graph attention for drug side-effect prediction."
+authors:
+  - family-names: "Zaman"
+    given-names: "Takbir"
+url: "https://github.com/TakbirZaman/mr-kgat-ablation-study"
+repository-code: "https://github.com/TakbirZaman/mr-kgat-ablation-study"
+license: "MIT"
+keywords:
+  - "knowledge-graph"
+  - "graph-attention"
+  - "drug-side-effects"
+  - "ablation-study"
+  - "kaggle"
+date-released: "2026-12-09"
+version: "1.0.0"

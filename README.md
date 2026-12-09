@@ -57,3 +57,9 @@ The notebooks were renamed from their original working titles
 names above, and the title/`Ablation setting` header of each notebook was
 corrected to match the configuration actually implemented in its code.
 No model, training, or evaluation code was changed during renaming.
+
+## Licence and citation
+
+The code in this repository is released under the MIT Licence (see
+`LICENSE`). The dataset is released under CC0 1.0 (see the Dataset section
+above). If you use this code, please cite it using `CITATION.cff`.
